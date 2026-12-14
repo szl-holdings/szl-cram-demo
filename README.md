@@ -2,10 +2,20 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/szl-cram-demo](https://huggingface.co/spaces/SZLHOLDINGS/szl-cram-demo), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+The clinical scope and data boundary are UNKNOWN. The excerpt does not establish non-clinical status, whether patient data or PHI are accepted, or synthetic-only operation.
+
 ## Run it
 
 - ```bash
 docker build -t szl-cram-demo . && docker run -p 7860:7860 szl-cram-demo
+## What this is NOT
+
+- It is not a complete mirror of the Space tree: `Dockerfile` and `default.conf` were skipped as binary or >256KB, and binaries remain on the Space.
+- It is not a trained-parameter solver: the static demo uses one hand-set weight and zero trained parameters.
+- It does not guarantee a zero-energy result on every board: extreme boards may stall above zero energy.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/szl-cram-demo
 
