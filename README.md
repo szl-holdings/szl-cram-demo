@@ -80,7 +80,7 @@ PyPI: szl-cram (queued). Models + datasets: SZLHOLDINGS org.
 
 A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
 
-- **Repo:** [SZLHOLDINGS/szl-cram-demo](https://huggingface.co/SZLHOLDINGS/szl-cram-demo)
+- **Repo:** [SZLHOLDINGS/szl-cram-demo](https://huggingface.co/spaces/SZLHOLDINGS/szl-cram-demo)
 - **Canonical source:** https://github.com/szl-holdings (org)
 
 <p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
